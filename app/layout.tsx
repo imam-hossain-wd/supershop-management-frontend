@@ -1,6 +1,8 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import StoreProvider from "@/Providers/StoreProviders";
+import Navbar from "@/components/shared/Navbar/Navbar";
+import { BottomNav } from "@/components/shared/Navbar/BottomNav";
 
 
 const geistSans = Geist({
@@ -32,6 +34,8 @@ export default function RootLayout({
       >
         <div>
           <StoreProvider>
+            <Navbar />
+            <BottomNav />
             {children}
           </StoreProvider>
         </div>
