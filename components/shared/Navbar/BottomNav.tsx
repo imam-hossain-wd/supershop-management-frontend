@@ -46,7 +46,7 @@ export function BottomNav({ className, cartCount = 0 }: BottomNavProps) {
       badge: cartCount
     },
     {
-      name: "Cart",
+      name: "Wishlist",
       href: "/cart",
       icon: Heart,
       color: "primary",

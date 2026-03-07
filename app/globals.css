@@ -12,6 +12,34 @@
 /* color primary select- 1 #20A643 */
 /* color primary select- 2 #00943B */
 
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns per row */
+  gap: 20px; /* space between cards */
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 20px;
+}
+
+/* Optional: make it responsive */
+@media (max-width: 1024px) {
+  .products-container {
+    grid-template-columns: repeat(3, 1fr); /* 3 columns for tablets */
+  }
+}
+
+@media (max-width: 768px) {
+  .products-container {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns for small screens */
+  }
+}
+
+@media (max-width: 480px) {
+  .products-container {
+    grid-template-columns: 1fr; /* 1 column for mobile */
+  }
+}
+
 
 @theme inline {
   --color-background: var(--background);
